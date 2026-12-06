@@ -1,7 +1,7 @@
 // Central, editable content. Everything here comes from your resume / brief; empty arrays render a tidy "coming soon" state.
 export const site = {
   name: 'Manasvi Mahesh Gome',
-  logo: 'MANASVI.',
+  logo: 'MANASVI MAHESH GOME',
   email: 'gomemanasvi@gmail.com',
   linkedin: 'https://www.linkedin.com/in/manasvi-gome-2952b0417/',
   github: 'https://github.com/Manasvi1708',
@@ -70,8 +70,7 @@ export const education = [
 export const featuredCert = {
   title: 'AWS Educate: Introduction to Generative AI', type: 'Training Badge', issuer: 'Amazon Web Services Training and Certification',
   url: 'https://www.credly.com/badges/8eaaa9eb-b4f3-42cd-95bf-d823d8908d30/public_url',
-  image: '', // add e.g. '/images/aws-genai-badge.png' once you place the badge image in public/images
-}
+image: '/images/aws-genai-badge.png',}
 export const otherCerts = ['Adobe Design Fundamentals with AI (97.5%)', 'Adobe Digital Productivity (90%)', 'IBM SkillsBuild', 'MS-CIT (96/100)', 'Java Full Stack Development, Success Classes of Engineering', 'Currently learning: Machine Learning, Success Classes of Engineering']
 
 export const interests: string[] = [

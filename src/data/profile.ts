@@ -74,4 +74,10 @@ export const featuredCert = {
 }
 export const otherCerts = ['Adobe Design Fundamentals with AI (97.5%)', 'Adobe Digital Productivity (90%)', 'IBM SkillsBuild', 'MS-CIT (96/100)', 'Java Full Stack Development, Success Classes of Engineering', 'Currently learning: Machine Learning, Success Classes of Engineering']
 
-export const interests: string[] = []
+export const interests: string[] = [
+  'Full-Stack Development',
+  'Artificial Intelligence & Machine Learning',
+  'Generative AI & RAG Systems',
+  'Internet of Things (IoT)',
+  'Creative Technology',
+]

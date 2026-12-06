@@ -1,0 +1,13 @@
+# Content that needs your confirmation
+- **Quiz screenshot:** none was received. Add `public/images/projects/quiz.jpg` and set `image` for `quiz`.
+- **AWS badge image:** not received. Save it in `public/images/` and set `featuredCert.image`.
+- **RizzChat sign-up screenshot:** used as you instructed; the Quiz app's repo has a name-entry form, so confirm the dark "Sign Up" screen really belongs to RizzChat.
+- **Heart twin:** image is illustrative only; add real dashboard / hardware photos and a repository if one exists.
+- **CityCare:** resume says Java + MySQL; confirm the stack of the hosted demo and add a GitHub URL if it exists. Features are limited to resume and screenshot evidence.
+- **Virtual Banking:** resume says core Java/OOP; the GitHub README shows Spring Boot + MySQL. The site follows the README.
+- **Live demos:** links come from your resume; their availability was not checked.
+- **Internship:** shown as "Software Engineer Intern", unpaid academic tie-up (your wording). The resume says "Full-Stack Development Intern".
+- **ACCES:** Cultural Secretary is listed under Student Council (per resume).
+- **Social preview image:** currently your portrait. Replace with a 1200×630 image.
+- **Learnings / challenges:** left out of every project until you supply them.
+- **IP-SAKTI repo:** it is the team's repository and is titled "Kryonix"; confirm that is intended.

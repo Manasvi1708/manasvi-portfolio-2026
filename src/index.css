@@ -1,0 +1,12 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:243 236 232;--fg:37 13 24;--muted:107 85 96;--surface:229 218 221;--wine:84 29 53;--gold:122 92 48;--chrome:120 105 110}
+.dark{--bg:37 13 24;--fg:243 236 232;--muted:184 166 169;--surface:47 21 34;--gold:216 184 140;--chrome:184 166 169}
+html{scroll-behavior:smooth;color-scheme:light}html.dark{color-scheme:dark}
+body{@apply bg-bg text-fg font-sans antialiased;transition:background-color .4s,color .4s;overflow-x:hidden}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+:focus-visible{outline:2px solid rgb(var(--gold));outline-offset:3px}
+::selection{background:rgb(var(--gold)/.4)}
+.outline-text{-webkit-text-stroke:1.5px rgb(var(--fg));color:transparent}
+@keyframes scrollcue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.scrollcue{animation:scrollcue 2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scrollcue{animation:none}*{transition-duration:.01ms!important}}

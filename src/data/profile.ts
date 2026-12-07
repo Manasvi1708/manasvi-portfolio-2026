@@ -5,7 +5,7 @@ export const site = {
   email: 'gomemanasvi@gmail.com',
   linkedin: 'https://www.linkedin.com/in/manasvi-gome-2952b0417/',
   github: 'https://github.com/Manasvi1708',
-  location: 'Dombivli, Maharashtra, India',
+  location: 'Mumbai, Maharashtra, India',
   resume: '/resume/Manasvi-Mahesh-Gome-Resume.pdf',
   photo: '/images/manasvi-profile.jpg', // replace this file to change the portrait
   // Set show:true yourself when you want the status badge to appear.
@@ -29,15 +29,19 @@ export const skills: { group: string; items: Skill[] }[] = [
   { group: 'Tools and platforms', items: [{ name: 'Git' }, { name: 'GitHub' }, { name: 'VS Code' }, { name: 'PyCharm' }, { name: 'Postman' }, { name: 'Docker', learning: true }] },
 ]
 
+
 export const experience = [{
-  org: 'Sapphire Infocom Pvt. Ltd.', role: 'Software Engineer Intern', period: 'August 2026 – Present',
-  note: 'Unpaid academic internship / tie-up arranged through my college. I am building a full-stack MERN project on an assigned topic.',
+  org: 'Sapphire Infocom Pvt. Ltd.',
+  role: 'Software Engineer Intern',
+  period: 'August 2026 - Present',
+  note: 'Working on CureLink, a full-stack digital appointment and health-record portal, while leading a team of four.',
   points: [
-    'Team Leader of four on CureLink, a digital appointment and health-record portal (MongoDB, Express.js, React, Node.js), currently in progress.',
-    'Developing backend APIs, designing and managing the database, implementing authentication and contributing to the UI.',
-    'Project goals include online appointment booking with availability checks, role-based access and electronic medical records.',
+    'Leading a four-member team in developing CureLink using MongoDB, Express.js, React and Node.js.',
+    'Developing backend APIs, designing and managing the database, implementing authentication and contributing to the user interface.',
+    'Working on features including online appointment booking, availability checks, role-based access and electronic medical records.',
   ],
 }]
+
 
 export const leadership = [
   { role: 'General Secretary', org: 'ACCES Committee', period: '2026–27' },

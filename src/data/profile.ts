@@ -6,7 +6,7 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/manasvi-gome-2952b0417/',
   github: 'https://github.com/Manasvi1708',
   location: 'Mumbai, Maharashtra, India',
-  resume: '/resume/Manasvi-Mahesh-Gome-Resume.pdf',
+  resume: '/resume/Manasvi_Gome_Resume_Final.pdf',
   photo: '/images/manasvi-profile.jpg', // replace this file to change the portrait
   // Set show:true yourself when you want the status badge to appear.
   availability: { show: false, label: 'Open to internship opportunities' },

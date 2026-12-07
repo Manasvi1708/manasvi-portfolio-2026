@@ -17,7 +17,7 @@ export default function Contact() {
       <div className="grid gap-16 lg:grid-cols-2">
         <div>
           <h1 className="font-serif text-5xl leading-tight md:text-7xl">Let's talk.</h1>
-          <p className="mt-6 max-w-md text-lg text-muted">For internships, collaborations or just to say hello. Based in {site.location}.</p>
+          <p className="mt-6 max-w-md text-lg text-muted">Open to internships, full-time opportunities and collaborations. Always excited to connect, build and create meaningful solutions. Based in {site.location}.</p>
           <ul className="mt-10 divide-y divide-fg/15 border-y border-fg/15">
             {links.map(({ icon: I, label, href }) => (
               <li key={label}><a href={href} {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})} {...(href === site.resume ? { download: true } : {})} className="flex min-h-[56px] items-center gap-4 hover:text-gold"><I size={20} aria-hidden />{label}</a></li>
